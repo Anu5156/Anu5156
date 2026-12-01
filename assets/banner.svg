@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Anushka Acharya — Software Engineer · Java · Distributed Systems · Applied GenAI">
+  <title>Anushka Acharya — Software Engineer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#0E1528"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#7DD3FC"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .sans{font-family:'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .in{opacity:0;animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) forwards}
+      .d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.75s}.d4{animation-delay:1.05s}
+      @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+      .cursor{animation:blink 1.05s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .node{fill:#0B1020;stroke:#7DD3FC;stroke-width:2}
+      .pulse{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.25)}}
+      .e{stroke:#334155;stroke-width:1.4;fill:none}
+      .flow{stroke:url(#edge);stroke-width:2.2;fill:none;stroke-dasharray:28 240;animation:flow 3.6s linear infinite}
+      @keyframes flow{from{stroke-dashoffset:268}to{stroke-dashoffset:0}}
+      .float{animation:float 9s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-30px,18px)}}
+      .float2{animation:float2 11s ease-in-out infinite}
+      @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-14px)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)" opacity=".55"/>
+    <ellipse class="float" cx="980" cy="90" rx="320" ry="220" fill="url(#glowA)"/>
+    <ellipse class="float2" cx="160" cy="320" rx="300" ry="200" fill="url(#glowB)"/>
+
+    <!-- Graph motif: a small layered nearest-neighbour graph -->
+    <g transform="translate(770 40)">
+      <path class="e" d="M40 70 L150 30 L270 80 L370 40"/>
+      <path class="e" d="M40 70 L120 150 L230 170 L370 40"/>
+      <path class="e" d="M150 30 L120 150 M270 80 L230 170 M270 80 L340 200 L230 170"/>
+      <path class="e" d="M120 150 L60 240 L180 260 L230 170 M180 260 L340 200"/>
+      <path class="flow" d="M40 70 L150 30 L270 80 L340 200 L180 260"/>
+      <path class="flow" style="animation-delay:1.2s" d="M60 240 L120 150 L230 170 L270 80 L370 40"/>
+      <path class="flow" style="animation-delay:2.3s" d="M40 70 L120 150 L180 260 L340 200"/>
+      <circle class="node pulse" cx="40" cy="70" r="6"/>
+      <circle class="node pulse" style="animation-delay:.4s" cx="150" cy="30" r="5"/>
+      <circle class="node pulse" style="animation-delay:.8s" cx="270" cy="80" r="7"/>
+      <circle class="node pulse" style="animation-delay:1.2s" cx="370" cy="40" r="5"/>
+      <circle class="node pulse" style="animation-delay:1.6s" cx="120" cy="150" r="7"/>
+      <circle class="node pulse" style="animation-delay:2s" cx="230" cy="170" r="6"/>
+      <circle class="node pulse" style="animation-delay:2.4s" cx="340" cy="200" r="6"/>
+      <circle class="node pulse" style="animation-delay:2.8s" cx="60" cy="240" r="5"/>
+      <circle class="node pulse" style="animation-delay:3.1s" cx="180" cy="260" r="7"/>
+      <circle cx="230" cy="170" r="3" fill="#A78BFA"/>
+    </g>
+
+    <!-- Text block -->
+    <g transform="translate(64 0)">
+      <text class="mono in d1" x="0" y="92" font-size="17" fill="#64748B">~/anushka <tspan fill="#22D3EE">$</tspan> <tspan fill="#CBD5E1">whoami</tspan><tspan class="cursor" fill="#7DD3FC"> ▍</tspan></text>
+      <text class="sans in d2" x="-3" y="160" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#name)">Anushka Acharya</text>
+      <text class="sans in d3" x="0" y="204" font-size="22" font-weight="500" fill="#E2E8F0">Software Engineer <tspan fill="#475569">·</tspan> Java <tspan fill="#475569">·</tspan> Distributed Systems <tspan fill="#475569">·</tspan> Applied GenAI</text>
+      <g transform="translate(0 236)"><g class="in d4">
+        <rect width="262" height="34" rx="17" fill="#111A2E" stroke="#1E3A5F"/>
+        <text class="mono" x="18" y="22" font-size="14" fill="#93C5FD">B.Tech CSE · DSU Bengaluru</text>
+        <rect x="274" width="150" height="34" rx="17" fill="#111A2E" stroke="#1E3A5F"/>
+        <text class="mono" x="292" y="22" font-size="14" fill="#C4B5FD">CGPA 9.08/10</text>
+        <rect x="436" width="232" height="34" rx="17" fill="#111A2E" stroke="#1E3A5F"/>
+        <text class="mono" x="454" y="22" font-size="14" fill="#67E8F9">Open to SDE internships</text>
+      </g></g>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#1E293B"/>
+  </g>
+</svg>
