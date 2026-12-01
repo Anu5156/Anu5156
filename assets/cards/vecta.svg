@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Vecta: Distributed vector database written from scratch in Java">
+  <title>Vecta</title>
+  <defs>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F97316" stop-opacity="1"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0; 1 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#F97316" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .sans{font-family:'Segoe UI','Inter',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .dot{animation:p 2.4s ease-in-out infinite}
+      @keyframes p{50%{opacity:.35}}
+    </style>
+    <clipPath id="c"><rect width="600" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="600" height="300" fill="#0B1020"/>
+    <rect width="600" height="300" fill="url(#glow)"/>
+    <rect width="600" height="3" fill="url(#sweep)"/>
+    <text class="sans" x="32" y="56" font-size="26" font-weight="700" fill="#F1F5F9">Vecta</text>
+    <text class="sans" x="32" y="84" font-size="15" fill="#F97316">Distributed vector database written from scratch in Java</text>
+    <circle cx="38" cy="117" r="3" fill="#F97316"/><text class="sans" x="50" y="122" font-size="15" fill="#CBD5E1">HNSW approximate-nearest-neighbour index + product</text>
+    <text class="sans" x="50" y="146" font-size="15" fill="#CBD5E1">quantization; SIMD distance kernels (JDK Vector API)</text>
+    <circle cx="38" cy="165" r="3" fill="#F97316"/><text class="sans" x="50" y="170" font-size="15" fill="#CBD5E1">Write-ahead log with crash recovery; Raft consensus</text>
+    <circle cx="38" cy="189" r="3" fill="#F97316"/><text class="sans" x="50" y="194" font-size="15" fill="#CBD5E1">Hybrid BM25 + vector search (RRF) · JMH benchmarks</text>
+    <rect x="32" y="226" width="46" height="26" rx="13" fill="#111A2E" stroke="#1F2A44"/><text class="mono" x="55" y="243.5" text-anchor="middle" font-size="12.5" fill="#CBD5E1">Java</text>
+    <rect x="86" y="226" width="62" height="26" rx="13" fill="#111A2E" stroke="#1F2A44"/><text class="mono" x="117" y="243.5" text-anchor="middle" font-size="12.5" fill="#CBD5E1">Gradle</text>
+    <rect x="156" y="226" width="46" height="26" rx="13" fill="#111A2E" stroke="#1F2A44"/><text class="mono" x="179" y="243.5" text-anchor="middle" font-size="12.5" fill="#CBD5E1">Raft</text>
+    <rect x="210" y="226" width="46" height="26" rx="13" fill="#111A2E" stroke="#1F2A44"/><text class="mono" x="234" y="243.5" text-anchor="middle" font-size="12.5" fill="#CBD5E1">HNSW</text>
+    <rect x="265" y="226" width="62" height="26" rx="13" fill="#111A2E" stroke="#1F2A44"/><text class="mono" x="296" y="243.5" text-anchor="middle" font-size="12.5" fill="#CBD5E1">Docker</text>
+    <text class="mono dot" x="572" y="56" text-anchor="end" font-size="12" fill="#94A3B8">In progress · systems project</text>
+    <rect x="0.5" y="0.5" width="599" height="299" rx="16" fill="none" stroke="#1E293B"/>
+  </g>
+</svg>
