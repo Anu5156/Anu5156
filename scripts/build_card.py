@@ -39,15 +39,15 @@ PROFILE = [
     ("kv", "Uptime", "{uptime}"),
     ("kv", "CGPA", "9.08 / 10"),
     ("gap",),
-    ("kv", "Languages.Programming", "Java, Python, JavaScript, SQL"),
-    ("kv", "Languages.Web", "React, HTML, CSS"),
-    ("kv", "Frameworks", "FastAPI, Streamlit, Maven, Gradle"),
+    ("kv", "Languages.Programming", "Java, Python, JS, TypeScript, SQL"),
+    ("kv", "Languages.Web", "React, Next.js, HTML, CSS"),
+    ("kv", "Frameworks", "FastAPI, Streamlit, Maven"),
     ("kv", "AI.Stack", "RAG, BM25, scikit-learn, Gemini, Groq"),
     ("kv", "Learning.Now", "DSA in Java, PySpark, MERN"),
     ("sec", "Experience"),
     ("kv", "Internship", "Data Analyst @ Bluestock Fintech '26"),
     ("kv", "Capstone", "Self-correcting tool-calling LLM agents"),
-    ("kv", "Hackathons", "SIH '26, HackerRank Orchestrate"),
+    ("kv", "Hackathons", "SIH '26, iQOO Top 100, HackerRank"),
     ("sec", "Contact"),
     ("kv", "Email", "{email}"),
     ("kv", "LinkedIn", "anushka-acharya-915016312"),
@@ -285,7 +285,14 @@ def main() -> None:
     token = os.environ.get("GITHUB_TOKEN")
     if token or os.environ.get("REFRESH") == "1":
         try:
-            stats = fetch_stats(token)
+            fresh = fetch_stats(token)
+            if not EMAILS or fresh["commits"] == 0:
+                # Without AUTHOR_EMAILS no commits can be attributed: keep the last good
+                # commit / line counts and only refresh repos, stars and followers.
+                print("AUTHOR_EMAILS not set or no commits matched; keeping cached commit stats", file=sys.stderr)
+                fresh = {**fresh, **{k: stats[k] for k in ("commits", "contributed", "added", "deleted")
+                                     if stats.get(k)}}
+            stats = fresh
             cache.write_text(json.dumps(stats, indent=2) + "\n")
         except Exception as e:  # keep the last good card rather than failing the build
             print("stats refresh failed, using cached values:", e, file=sys.stderr)
